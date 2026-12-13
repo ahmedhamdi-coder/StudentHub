@@ -1,0 +1,6 @@
+{
+  "name": "studenthub-tests",
+  "private": true,
+  "scripts": { "ui": "node ui_test.js" },
+  "devDependencies": { "jsdom": "^26.0.0" }
+}
